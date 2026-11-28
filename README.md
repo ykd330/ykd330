@@ -1,16 +1,15 @@
-## Hi there 👋
+## 👋 안녕하세요, 온디바이스 AI·임베디드 SW 개발자를 준비하는 유경도입니다
 
-<!--
-**ykd330/ykd330** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- 🎓 KDT AI캠퍼스 온디바이스AI SW개발 2기 (2026.11 ~ 2027.06)
+- 🔧 관심 분야: 임베디드 리눅스, 펌웨어, 엣지 AI 추론 최적화
 
-Here are some ideas to get you started:
+### 🛠 기술 스택
+C · Python · STM32 · Embedded Linux · Git
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🧠 프로젝트
+| 프로젝트 | 내용 | 기술 |
+|---|---|---|
+| [SmartLight](https://github.com/아이디/Project-SmartLight) | PWM으로 밝기를 조절하는 무드등 | C, STM32, PWM |
+
+### 📚 실습 기록
+- [Practice-ARMCortexM4](https://github.com/ykd330/Practice-ARMCortexM4) — Cortex-M 펌웨어 실습
