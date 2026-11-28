@@ -9,7 +9,7 @@ C · Python · STM32 · Embedded Linux · Git
 ### 🧠 프로젝트
 | 프로젝트 | 내용 | 기술 |
 |---|---|---|
-| [MotorControl](https://github.com/ykd330/Project-MotorControl) | Switch와 UART 통신으로 모터의 방향과 속도를 제어하는 프로젝트 | C, STM32, PWM, INTERRUPT |
+| [MotorControl](https://github.com/ykd330/Project-MotorControl) | 버튼과 UART 통신으로 모터의 방향과 속도를 제어하는 프로젝트 | C, STM32, PWM, INTERRUPT |
 
 ### 📚 실습 기록
 - [Practice-ARMCortexM4](https://github.com/ykd330/Practice-ARMCortexM4) — Cortex-M 펌웨어 실습
