@@ -15,4 +15,4 @@ C · Python · STM32 · Embedded Linux · Git
 ### 📚 실습 기록
 - ~[Practice-ARMCortexM4]() — Cortex-M 펌웨어 실습~
 - ~[Practice-Linux]() - Linux 실습~
-- [Practice-Python](https://github.com/ykd330/Practice-Python) - Python 실습
+- [Practice-Python](https://github.com/ykd330/Practice-Python-Examples) - Python 실습
