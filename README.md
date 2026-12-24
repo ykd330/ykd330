@@ -4,7 +4,7 @@
 - 🔧 관심 분야: 임베디드 리눅스, 펌웨어, 엣지 AI 추론 최적화
 
 ### 🛠 기술 스택
-C · Python · STM32 · Embedded Linux · Git
+C · Python · STM32 · Embedded Linux · Git · PyQt5 
 
 ### 🧠 프로젝트
 | 프로젝트 | 내용 | 기술 |
