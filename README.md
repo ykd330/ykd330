@@ -16,3 +16,4 @@ C · Python · STM32 · Embedded Linux · Git · PyQt5
 - ~[Practice-ARMCortexM4]() — Cortex-M 펌웨어 실습~
 - ~[Practice-Linux]() - Linux 실습~
 - [Practice-Python](https://github.com/ykd330/Practice-Python-Examples) - Python 실습
+- [Practice-PyQt5](https://github.com/ykd330/Practice-PyQt5-) - PyQt5 실습 및 정리
